@@ -44,7 +44,7 @@ export function DynamicAboutSection({ location, state, tagline }: DynamicAboutSe
             {location}'s Premier Wedding Turban Specialists
           </h2>
           <p className="text-lg text-muted-foreground leading-relaxed font-mono">
-            Safawala {location} is {location}'s leading wedding turban specialist, offering premium safa and pagdi services for grooms and baraatis. With 40+ years of expertise, we combine traditional craftsmanship with contemporary designs to create the perfect turban for your special day across all {location} areas.
+            Safawala {location} is a specialist wedding turban studio dedicated to refined safa and pagdi styling for grooms, families, and wedding guests. Drawing on more than four decades of craftsmanship, we combine authentic tying techniques with thoughtful, contemporary design to create a polished look for every celebration.
           </p>
         </div>
 
@@ -99,10 +99,10 @@ export function DynamicAboutSection({ location, state, tagline }: DynamicAboutSe
           <div className="space-y-6">
             <h3 className="text-3xl md:text-4xl font-bold text-foreground text-balance">Why Choose Safawala {location}?</h3>
             <p className="text-muted-foreground font-mono leading-relaxed text-lg">
-              Safawala {location} stands as {location}'s most trusted turban service, serving 750+ weddings annually with precision and elegance. Our expert team combines traditional turban-tying techniques with personalized styling to ensure every groom looks absolutely regal on their special day across all {location} areas.
+              Every Safawala experience is built around careful styling, reliable service, and respect for the traditions behind the celebration. Our experienced team works closely with each client to select the right fabric, colour, silhouette, and finish, ensuring the groom and wedding party look confident, coordinated, and impeccably presented.
             </p>
             <p className="text-muted-foreground font-mono leading-relaxed text-lg">
-              With four decades of heritage, we've perfected the art of creating stunning turbans for weddings, engagements, and special ceremonies. From classic burgundy and gold safas to modern fusion designs, Safawala {location} delivers premium quality, perfect fitting, and exceptional service across all of {state || location}.
+              From classic heritage styles to modern wedding designs, every safa is prepared with attention to fit, comfort, and detail. Whether you are planning an intimate ceremony or a large celebration, Safawala {location} provides a professional service tailored to your occasion across {state || location}.
             </p>
             <ul className="space-y-3">
               {[
