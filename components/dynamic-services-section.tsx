@@ -27,28 +27,28 @@ export function DynamicServicesSection({ location, domain }: DynamicServicesSect
   const services = [
     {
       title: "Wedding Safa Tying",
-      description: `Professional traditional safa tying for grooms and wedding guests in ${location}`,
+      description: `Refined traditional safa tying for grooms and wedding guests in ${location}`,
       href: findServicePage(['wedding-safa', 'safa-for-wedding', 'bridal-safa']),
       icon: Crown,
       seoTitle: `Expert Wedding Safa Tying Service in ${location}`,
     },
     {
       title: "Groom Styling",
-      description: `Complete groom appearance with pagdi, sehra, and feta coordination in ${location}`,
+      description: `Complete groom styling with coordinated pagdi, sehra, and feta details in ${location}`,
       href: findServicePage(['groom-safa', 'groom-turban', 'dulha-safa', 'groom-pagdi']),
       icon: Award,
       seoTitle: `Professional Groom Pagdi Tying Service in ${location}`,
     },
     {
       title: "Group Services",
-      description: `Professional turban service for barati and guest groups in ${location}`,
+      description: `Coordinated turban styling for baraat parties and wedding guests in ${location}`,
       href: findServicePage(['barati-safa', 'group-safa', 'baarat-safa']),
       icon: Users,
       seoTitle: `Barati Safa Pagdi Service for Groups in ${location}`,
     },
     {
       title: "Designer Safas",
-      description: `Bespoke custom turban designs for trend-setting grooms in ${location}`,
+      description: `Custom turban designs tailored to the groom, wedding theme, and venue in ${location}`,
       href: findServicePage(['designer-safa', 'designer-turban', 'custom-safa', 'luxury-safa']),
       icon: Zap,
       seoTitle: `Designer Wedding Safa Service in ${location}`,
